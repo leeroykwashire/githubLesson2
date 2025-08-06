@@ -135,9 +135,10 @@ form input{
 
 footer{
     background-color: #a67e26;
-    color: white;
+    color: grey;
     padding: 10px;
     text-align: center;
+
 }
 
 nav li a:hover{
